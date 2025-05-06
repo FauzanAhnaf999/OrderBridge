@@ -1,3 +1,4 @@
+
 import type { Config } from "tailwindcss";
 
 export default {
@@ -61,7 +62,12 @@ export default {
 					'accent-foreground': 'hsl(var(--sidebar-accent-foreground))',
 					border: 'hsl(var(--sidebar-border))',
 					ring: 'hsl(var(--sidebar-ring))'
-				}
+				},
+				tjb: {
+					'blue': '#1E3A8A',
+					'light-blue': '#93C5FD',
+					'gray': '#F3F4F6',
+				},
 			},
 			borderRadius: {
 				lg: 'var(--radius)',
